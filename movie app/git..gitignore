@@ -1,0 +1,9 @@
+# Private API configuration
+movie app/config.js
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/

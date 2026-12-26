@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Movie Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <h1>🎬 Movie Explorer</h1>
+
+        <p>Discover your next favourite movie</p>
+
+    </header>
+
+    <main class="container">
+
+        <!-- Search Section -->
+
+        <form id="searchForm" class="search-box">
+
+            <input
+                type="text"
+                id="movieInput"
+                placeholder="Search movies..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" id="searchBtn">
+                Search
+            </button>
+
+        </form>
+
+        <!-- Loading -->
+
+        <p id="loading" class="loading hidden">
+            Searching for movies...
+        </p>
+
+        <!-- Error -->
+
+        <p id="errorMessage" class="error hidden"></p>
+
+        <!-- Search Results -->
+
+        <section id="movieResults" class="movie-grid">
+
+        </section>
+
+        <!-- Movie Details Modal -->
+
+        <div id="movieModal" class="modal hidden">
+
+            <div class="modal-content">
+
+                <button id="closeModal" class="close-btn">
+                    &times;
+                </button>
+
+                <div id="movieDetails"></div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Movie Explorer | Powered by OMDb API</p>
+    </footer>
+
+</body>
+</html>
